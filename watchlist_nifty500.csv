@@ -1,0 +1,502 @@
+Company,Symbol,Industry,Score %,Valuation,Current Price,Fair Value (Graham),Margin of Safety %,Red Flags,Shortlisted,Clean,Updated
+Indian Oil Corporation Ltd.,IOC,Oil Gas & Consumable Fuels,100,Undervalued,144.0,352.2,59.1,0,Yes,Yes,2026-11-29
+REC Ltd.,RECLTD,Financial Services,100,Undervalued,295.0,683.7,56.9,0,Yes,Yes,2026-11-29
+Bank of India,BANKINDIA,Financial Services,100,Undervalued,162.0,357.3,54.7,0,Yes,Yes,2026-11-29
+Bank of Baroda,BANKBARODA,Financial Services,100,Undervalued,275.0,590.4,53.4,0,Yes,Yes,2026-11-29
+Chennai Petroleum Corporation Ltd.,CHENNPETRO,Oil Gas & Consumable Fuels,100,Undervalued,1352.0,2805.0,51.8,0,Yes,Yes,2026-11-29
+Canara Bank,CANBK,Financial Services,100,Undervalued,131.0,267.0,50.9,0,Yes,Yes,2026-11-29
+Great Eastern Shipping Co. Ltd.,GESHIP,Services,100,Undervalued,1551.0,3045.2,49.1,0,Yes,Yes,2026-11-29
+Jammu & Kashmir Bank Ltd.,J&KBANK,Financial Services,100,Undervalued,166.0,276.6,40.0,0,Yes,Yes,2026-11-29
+Housing & Urban Development Corporation Ltd.,HUDCO,Financial Services,100,Undervalued,156.0,240.3,35.1,0,Yes,Yes,2026-11-29
+Indian Overseas Bank,IOB,Financial Services,100,Undervalued,30.8,40.4,23.8,0,Yes,Yes,2026-11-29
+Coal India Ltd.,COALINDIA,Oil Gas & Consumable Fuels,100,Undervalued,389.0,502.3,22.6,0,Yes,Yes,2026-11-29
+Indian Bank,INDIANB,Financial Services,100,Undervalued,930.0,1193.2,22.1,0,Yes,Yes,2026-11-29
+Cholamandalam Financial Holdings Ltd.,CHOLAHLDNG,Financial Services,100,Undervalued,1368.0,1736.4,21.2,0,Yes,Yes,2026-11-29
+Mahindra & Mahindra Financial Services Ltd.,M&MFIN,Financial Services,100,Fairly valued,284.0,343.9,17.4,0,Yes,Yes,2026-11-29
+Aptus Value Housing Finance India Ltd.,APTUS,Financial Services,100,Fairly valued,188.0,224.2,16.2,0,Yes,Yes,2026-11-29
+IIFL Finance Ltd.,IIFL,Financial Services,100,Fairly valued,598.0,691.0,13.5,0,Yes,Yes,2026-11-29
+National Aluminium Co. Ltd.,NATIONALUM,Metals & Mining,100,Fairly valued,305.0,345.5,11.7,0,Yes,Yes,2026-11-29
+Bank of Maharashtra,MAHABANK,Financial Services,100,Fairly valued,95.7,106.7,10.3,1,Yes,Yes,2026-11-29
+State Bank of India,SBIN,Financial Services,100,Fairly valued,1124.0,1228.5,8.5,0,Yes,Yes,2026-11-29
+Muthoot Finance Ltd.,MUTHOOTFIN,Financial Services,100,Fairly valued,2610.0,2734.8,4.6,0,Yes,Yes,2026-11-29
+Axis Bank Ltd.,AXISBANK,Financial Services,100,Fairly valued,1380.0,1261.5,-9.4,0,Yes,Yes,2026-11-29
+NATCO Pharma Ltd.,NATCOPHARM,Healthcare,100,Fairly valued,800.0,717.8,-11.5,2,Yes,No,2026-11-29
+Sarda Energy and Minerals Ltd.,SARDAEN,Metals & Mining,100,Fairly valued,470.0,401.8,-17.0,0,Yes,Yes,2026-11-29
+Redington Ltd.,REDINGTON,Services,100,Fairly valued,335.0,281.8,-18.9,2,Yes,No,2026-11-29
+Shriram Finance Ltd.,SHRIRAMFIN,Financial Services,100,Expensive,924.0,759.1,-21.7,1,No,No,2026-11-29
+Aadhar Housing Finance Ltd.,AADHARHFC,Financial Services,100,Expensive,423.0,338.9,-24.8,1,No,No,2026-11-29
+HDFC Bank Ltd.,HDFCBANK,Financial Services,100,Expensive,857.0,676.0,-26.8,0,No,No,2026-11-29
+Aavas Financiers Ltd.,AAVAS,Financial Services,100,Expensive,1116.0,815.7,-36.8,0,No,No,2026-11-29
+Indian Renewable Energy Development Agency Ltd.,IREDA,Financial Services,100,Expensive,126.0,89.9,-40.2,0,No,No,2026-11-29
+Capri Global Capital Ltd.,CGCL,Financial Services,100,Expensive,228.0,159.4,-43.0,0,No,No,2026-11-29
+ICICI Bank Ltd.,ICICIBANK,Financial Services,100,Expensive,1593.0,998.8,-59.5,0,No,No,2026-11-29
+Tata Capital Ltd.,TATACAP,Financial Services,100,Expensive,340.0,191.1,-78.0,0,No,No,2026-11-29
+NCC Ltd.,NCC,Construction,86,Undervalued,130.0,186.8,30.4,1,Yes,Yes,2026-11-29
+Bharat Petroleum Corporation Ltd.,BPCL,Oil Gas & Consumable Fuels,86,Undervalued,309.0,413.2,25.2,0,Yes,Yes,2026-11-29
+NTPC Ltd.,NTPC,Power,86,Fairly valued,320.0,390.3,18.0,0,Yes,Yes,2026-11-29
+JK Tyre & Industries Ltd.,JKTYRE,Automobile and Auto Components,86,Expensive,365.0,302.9,-20.5,0,No,No,2026-11-29
+Paradeep Phosphates Ltd.,PARADEEP,Chemicals,86,Expensive,142.0,113.7,-24.9,0,No,No,2026-11-29
+Indus Towers Ltd.,INDUSTOWER,Telecommunication,86,Expensive,378.0,301.9,-25.2,1,No,No,2026-11-29
+BLS International Services Ltd.,BLS,Consumer Services,86,Expensive,217.0,163.7,-32.6,0,No,No,2026-11-29
+Jindal Stainless Ltd.,JSL,Metals & Mining,86,Expensive,719.0,482.9,-48.9,0,No,No,2026-11-29
+Emmvee Photovoltaic Power Ltd.,EMMVEE,Capital Goods,86,Expensive,268.0,170.8,-56.9,0,No,No,2026-11-29
+Lupin Ltd.,LUPIN,Healthcare,86,Expensive,2016.0,1206.2,-67.1,0,No,No,2026-11-29
+Waaree Energies Ltd.,WAAREEENER,Capital Goods,86,Expensive,2377.0,1304.7,-82.2,0,No,No,2026-11-29
+Hindustan Zinc Ltd.,HINDZINC,Metals & Mining,86,Expensive,545.0,279.9,-94.7,0,No,No,2026-11-29
+Hexaware Technologies Ltd.,HEXT,Information Technology,86,Expensive,499.0,248.5,-100.8,0,No,No,2026-11-29
+Caplin Point Laboratories Ltd.,CAPLIPOINT,Healthcare,86,Expensive,2063.0,1022.0,-101.9,0,No,No,2026-11-29
+Mahindra & Mahindra Ltd.,M&M,Automobile and Auto Components,86,Expensive,3450.0,1689.6,-104.2,2,No,No,2026-11-29
+KPIT Technologies Ltd.,KPITTECH,Information Technology,86,Expensive,520.0,251.4,-106.8,1,No,No,2026-11-29
+eClerx Services Ltd.,ECLERX,Services,86,Expensive,1548.0,732.9,-111.2,0,No,No,2026-11-29
+Godfrey Phillips India Ltd.,GODFRYPHLP,Fast Moving Consumer Goods,86,Expensive,1797.0,840.1,-113.9,1,No,No,2026-11-29
+Usha Martin Ltd.,USHAMART,Capital Goods,86,Expensive,465.0,215.8,-115.4,0,No,No,2026-11-29
+Zydus Lifesciences Ltd.,ZYDUSLIFE,Healthcare,86,Expensive,1157.0,533.7,-116.8,0,No,No,2026-11-29
+Suzlon Energy Ltd.,SUZLON,Capital Goods,86,Expensive,36.4,16.8,-117.3,1,No,No,2026-11-29
+Adani Power Ltd.,ADANIPOWER,Power,86,Expensive,205.0,92.0,-122.9,0,No,No,2026-11-29
+Gravita India Ltd.,GRAVITA,Metals & Mining,86,Expensive,1470.0,658.6,-123.2,0,No,No,2026-11-29
+LTM Ltd.,LTM,Information Technology,86,Expensive,4320.0,1923.9,-124.5,0,No,No,2026-11-29
+Lodha Developers Ltd.,LODHA,Realty,86,Expensive,1252.0,497.5,-151.7,0,No,No,2026-11-29
+Premier Energies Ltd.,PREMIERENE,Capital Goods,86,Expensive,812.0,316.4,-156.6,1,No,No,2026-11-29
+Transformers And Rectifiers (India) Ltd.,TARIL,Capital Goods,86,Expensive,292.0,112.3,-160.0,1,No,No,2026-11-29
+Bajaj Auto Ltd.,BAJAJ-AUTO,Automobile and Auto Components,86,Expensive,10485.0,3779.3,-177.4,1,No,No,2026-11-29
+NBCC (India) Ltd.,NBCC,Construction,86,Expensive,75.5,27.1,-179.0,0,No,No,2026-11-29
+Indian Railway Catering And Tourism Corporation Ltd.,IRCTC,Consumer Services,86,Expensive,459.0,153.6,-198.7,0,No,No,2026-11-29
+Hindustan Copper Ltd.,HINDCOPPER,Metals & Mining,86,Expensive,418.0,125.1,-234.1,1,No,No,2026-11-29
+International Gemological Institute Ltd.,IGIL,Services,86,Expensive,430.0,118.5,-262.8,0,No,No,2026-11-29
+Tenneco Clean Air India Ltd.,TENNIND,Automobile and Auto Components,86,Expensive,450.0,117.0,-284.7,0,No,No,2026-11-29
+Power Finance Corporation Ltd.,PFC,Financial Services,80,Undervalued,328.0,893.9,63.3,0,Yes,Yes,2026-11-29
+LIC Housing Finance Ltd.,LICHSGFIN,Financial Services,80,Undervalued,595.0,1387.4,57.1,0,Yes,Yes,2026-11-29
+General Insurance Corporation of India,GICRE,Financial Services,80,Undervalued,336.0,698.2,51.9,1,Yes,Yes,2026-11-29
+Punjab National Bank,PNB,Financial Services,80,Undervalued,146.0,249.8,41.6,0,Yes,Yes,2026-11-29
+Union Bank of India,UNIONBANK,Financial Services,80,Undervalued,211.0,349.9,39.7,0,Yes,Yes,2026-11-29
+IDBI Bank Ltd.,IDBI,Financial Services,80,Undervalued,77.3,108.3,28.6,0,Yes,Yes,2026-11-29
+CreditAccess Grameen Ltd.,CREDITACC,Financial Services,80,Fairly valued,999.0,1112.4,10.2,0,Yes,Yes,2026-11-29
+PNB Housing Finance Ltd.,PNBHOUSING,Financial Services,80,Fairly valued,1162.0,1254.1,7.3,0,Yes,Yes,2026-11-29
+Life Insurance Corporation of India,LICI,Financial Services,80,Fairly valued,405.0,406.8,0.4,1,Yes,Yes,2026-11-29
+Bajaj Holdings & Investment Ltd.,BAJAJHLDNG,Financial Services,80,Fairly valued,11703.0,11166.9,-4.8,0,Yes,Yes,2026-11-29
+Federal Bank Ltd.,FEDERALBNK,Financial Services,80,Expensive,360.0,285.4,-26.1,0,No,No,2026-11-29
+IDFC First Bank Ltd.,IDFCFIRSTB,Financial Services,80,Expensive,86.8,66.9,-29.7,0,No,No,2026-11-29
+Sundaram Finance Ltd.,SUNDARMFIN,Financial Services,80,Expensive,4173.0,2598.1,-60.6,0,No,No,2026-11-29
+Kotak Mahindra Bank Ltd.,KOTAKBANK,Financial Services,80,Expensive,500.0,306.3,-63.2,0,No,No,2026-11-29
+Authum Investment & Infrastructure Ltd.,AIIL,Financial Services,80,Expensive,553.0,319.6,-73.0,1,No,No,2026-11-29
+Cholamandalam Investment and Finance Company Ltd.,CHOLAFIN,Financial Services,80,Expensive,1802.0,811.7,-122.0,0,No,No,2026-11-29
+Indian Energy Exchange Ltd.,IEX,Financial Services,80,Expensive,111.0,46.6,-138.4,0,No,No,2026-11-29
+Oil & Natural Gas Corporation Ltd.,ONGC,Oil Gas & Consumable Fuels,71,Undervalued,224.0,531.7,57.9,0,No,No,2026-11-29
+Oil India Ltd.,OIL,Oil Gas & Consumable Fuels,71,Undervalued,433.0,707.9,38.8,0,No,No,2026-11-29
+Chambal Fertilizers & Chemicals Ltd.,CHAMBLFERT,Chemicals,71,Undervalued,374.0,550.8,32.1,0,No,No,2026-11-29
+Hindalco Industries Ltd.,HINDALCO,Metals & Mining,71,Undervalued,923.0,1286.4,28.3,0,No,No,2026-11-29
+NLC India Ltd.,NLCINDIA,Power,71,Undervalued,237.0,328.3,27.8,0,No,No,2026-11-29
+NMDC Ltd.,NMDC,Metals & Mining,71,Undervalued,68.0,89.3,23.8,0,No,No,2026-11-29
+Apollo Tyres Ltd.,APOLLOTYRE,Automobile and Auto Components,71,Fairly valued,426.0,449.4,5.2,0,No,No,2026-11-29
+Petronet LNG Ltd.,PETRONET,Oil Gas & Consumable Fuels,71,Fairly valued,322.0,335.9,4.1,0,No,No,2026-11-29
+Nava Ltd.,NAVA,Power,71,Fairly valued,539.0,495.5,-8.8,1,No,No,2026-11-29
+Zensar Technolgies Ltd.,ZENSARTECH,Information Technology,71,Expensive,538.0,412.8,-30.3,0,No,No,2026-11-29
+Escorts Kubota Ltd.,ESCORTS,Capital Goods,71,Expensive,2576.0,1753.5,-46.9,0,No,No,2026-11-29
+Vedanta Ltd.,VEDL,Metals & Mining,71,Expensive,245.0,157.2,-55.8,1,No,No,2026-11-29
+LT Foods Ltd.,LTFOODS,Fast Moving Consumer Goods,71,Expensive,421.0,244.7,-72.0,0,No,No,2026-11-29
+Indiamart Intermesh Ltd.,INDIAMART,Consumer Services,71,Expensive,1541.0,849.4,-81.4,0,No,No,2026-11-29
+Hero MotoCorp Ltd.,HEROMOTOCO,Automobile and Auto Components,71,Expensive,5701.0,2832.9,-101.2,0,No,No,2026-11-29
+Oberoi Realty Ltd.,OBEROIRLTY,Realty,71,Expensive,1889.0,928.2,-103.5,0,No,No,2026-11-29
+Engineers India Ltd.,ENGINERSIN,Construction,71,Expensive,301.0,146.3,-105.8,1,No,No,2026-11-29
+AIA Engineering Ltd.,AIAENG,Capital Goods,71,Expensive,3386.0,1643.4,-106.0,0,No,No,2026-11-29
+Firstsource Solutions Ltd.,FSL,Services,71,Expensive,284.0,136.7,-107.8,0,No,No,2026-11-29
+Gallantt Ispat Ltd.,GALLANTT,Capital Goods,71,Expensive,540.0,233.8,-130.9,0,No,No,2026-11-29
+CCL Products (I) Ltd.,CCL,Fast Moving Consumer Goods,71,Expensive,922.0,393.2,-134.5,0,No,No,2026-11-29
+Elecon Engineering Co. Ltd.,ELECON,Capital Goods,71,Expensive,441.0,186.9,-135.9,0,No,No,2026-11-29
+SPR Auto Technologies Ltd.,SHRIPISTON,Automobile and Auto Components,71,Expensive,4064.0,1622.4,-150.5,0,No,No,2026-11-29
+Welspun Corp Ltd.,WELCORP,Capital Goods,71,Expensive,2302.0,903.0,-154.9,0,No,No,2026-11-29
+Coforge Ltd.,COFORGE,Information Technology,71,Expensive,2071.0,745.9,-177.7,0,No,No,2026-11-29
+Himadri Speciality Chemical Ltd.,HSCL,Chemicals,71,Expensive,549.0,197.2,-178.4,0,No,No,2026-11-29
+Sun Pharmaceutical Industries Ltd.,SUNPHARMA,Healthcare,71,Expensive,1900.0,655.6,-189.8,0,No,No,2026-11-29
+R R Kabel Ltd.,RRKABEL,Capital Goods,71,Expensive,1827.0,601.1,-203.9,0,No,No,2026-11-29
+Mazagoan Dock Shipbuilders Ltd.,MAZDOCK,Capital Goods,71,Expensive,1890.0,595.1,-217.6,1,No,No,2026-11-29
+Action Construction Equipment Ltd.,ACE,Capital Goods,71,Expensive,1326.0,413.7,-220.5,0,No,No,2026-11-29
+APL Apollo Tubes Ltd.,APLAPOLLO,Capital Goods,71,Expensive,1510.0,468.8,-222.1,0,No,No,2026-11-29
+Elgi Equipments Ltd.,ELGIEQUIP,Capital Goods,71,Expensive,558.0,159.5,-249.8,0,No,No,2026-11-29
+Inventurus Knowledge Solutions Ltd.,IKS,Information Technology,71,Expensive,1587.0,452.5,-250.7,1,No,No,2026-11-29
+Apar Industries Ltd.,APARINDS,Capital Goods,71,Expensive,14160.0,3915.0,-261.7,0,No,No,2026-11-29
+Olectra Greentech Ltd.,OLECTRA,Automobile and Auto Components,71,Expensive,1020.0,280.7,-263.3,0,No,No,2026-11-29
+Polycab India Ltd.,POLYCAB,Capital Goods,71,Expensive,7429.0,2022.8,-267.3,0,No,No,2026-11-29
+Varun Beverages Ltd.,VBL,Fast Moving Consumer Goods,71,Expensive,425.0,115.4,-268.4,0,No,No,2026-11-29
+HBL Engineering Ltd.,HBLENGINE,Capital Goods,71,Expensive,758.0,205.4,-269.0,0,No,No,2026-11-29
+Eicher Motors Ltd.,EICHERMOT,Automobile and Auto Components,71,Expensive,8004.0,2159.3,-270.7,0,No,No,2026-11-29
+JBM Auto Ltd.,JBMA,Automobile and Auto Components,71,Expensive,472.0,124.0,-280.6,2,No,No,2026-11-29
+Rainbow Childrens Medicare Ltd.,RAINBOW,Healthcare,71,Expensive,1273.0,331.3,-284.2,0,No,No,2026-11-29
+Cemindia Projects Ltd.,CEMPRO,Construction,71,Expensive,1406.0,340.4,-313.1,1,No,No,2026-11-29
+Schaeffler India Ltd.,SCHAEFFLER,Automobile and Auto Components,71,Expensive,3659.0,861.4,-324.8,0,No,No,2026-11-29
+Global Health Ltd.,MEDANTA,Healthcare,71,Expensive,1474.0,295.4,-399.0,0,No,No,2026-11-29
+Dixon Technologies (India) Ltd.,DIXON,Consumer Durables,71,Expensive,13138.0,2339.6,-461.6,0,No,No,2026-11-29
+Apollo Hospitals Enterprise Ltd.,APOLLOHOSP,Healthcare,71,Expensive,9128.0,1616.6,-464.7,0,No,No,2026-11-29
+TD Power Systems Ltd.,TDPOWERSYS,Capital Goods,71,Expensive,618.0,100.7,-514.0,1,No,No,2026-11-29
+Bosch Ltd.,BOSCHLTD,Automobile and Auto Components,71,Expensive,49170.0,7263.5,-576.9,0,No,No,2026-11-29
+TVS Motor Company Ltd.,TVSMOTOR,Automobile and Auto Components,71,Expensive,4526.0,661.0,-584.7,1,No,No,2026-11-29
+Aditya Infotech Ltd.,CPPLUS,Capital Goods,71,Expensive,4307.0,582.1,-639.8,2,No,No,2026-11-29
+Titan Company Ltd.,TITAN,Consumer Durables,71,Expensive,4675.0,609.1,-667.5,1,No,No,2026-11-29
+UCO Bank,UCOBANK,Financial Services,60,Undervalued,24.3,33.1,26.5,0,No,No,2026-11-29
+L&T Finance Ltd.,LTF,Financial Services,60,Expensive,276.0,190.1,-45.2,0,No,No,2026-11-29
+Aditya Birla Capital Ltd.,ABCAPITAL,Financial Services,60,Expensive,410.0,239.0,-71.6,0,No,No,2026-11-29
+Tata Investment Corporation Ltd.,TATAINVEST,Financial Services,60,Expensive,580.0,330.5,-75.5,0,No,No,2026-11-29
+Bajaj Finserv Ltd.,BAJAJFINSV,Financial Services,60,Expensive,1849.0,892.0,-107.3,0,No,No,2026-11-29
+Jio Financial Services Ltd.,JIOFIN,Financial Services,60,Expensive,223.0,105.1,-112.3,0,No,No,2026-11-29
+Angel One Ltd.,ANGELONE,Financial Services,60,Expensive,376.0,143.9,-161.4,1,No,No,2026-11-29
+Bajaj Finance Ltd.,BAJFINANCE,Financial Services,60,Expensive,1080.0,392.1,-175.5,0,No,No,2026-11-29
+360 ONE WAM Ltd.,360ONE,Financial Services,60,Expensive,1230.0,406.2,-202.8,0,No,No,2026-11-29
+Aditya Birla Sun Life AMC Ltd.,ABSLAMC,Financial Services,60,Expensive,983.0,320.8,-206.4,0,No,No,2026-11-29
+CRISIL Ltd.,CRISIL,Financial Services,60,Expensive,3926.0,1110.8,-253.4,0,No,No,2026-11-29
+Computer Age Management Services Ltd.,CAMS,Financial Services,60,Expensive,740.0,163.8,-351.8,0,No,No,2026-11-29
+HDFC Asset Management Company Ltd.,HDFCAMC,Financial Services,60,Expensive,2706.0,560.2,-383.1,0,No,No,2026-11-29
+Nippon Life India Asset Management Ltd.,NAM-INDIA,Financial Services,60,Expensive,1047.0,210.0,-398.6,0,No,No,2026-11-29
+Choice International Ltd.,CHOICEIN,Financial Services,60,Expensive,770.0,139.8,-450.8,0,No,No,2026-11-29
+Central Depository Services (India) Ltd.,CDSL,Financial Services,60,Expensive,1453.0,227.2,-539.5,0,No,No,2026-11-29
+BSE Ltd.,BSE,Financial Services,60,Expensive,3945.0,575.8,-585.1,0,No,No,2026-11-29
+Multi Commodity Exchange of India Ltd.,MCX,Financial Services,60,Expensive,3900.0,468.0,-733.4,0,No,No,2026-11-29
+Anand Rathi Wealth Ltd.,ANANDRATHI,Financial Services,60,Expensive,2412.0,218.2,-1005.3,0,No,No,2026-11-29
+Jaiprakash Power Ventures Ltd.,JPPOWER,Power,57,Undervalued,13.1,27.5,52.4,1,No,No,2026-11-29
+Shipping Corporation of India Ltd.,SCI,Services,57,Undervalued,255.0,462.8,44.9,0,No,No,2026-11-29
+Mangalore Refinery & Petrochemicals Ltd.,MRPL,Oil Gas & Consumable Fuels,57,Undervalued,166.0,227.7,27.1,0,No,No,2026-11-29
+IRB Infrastructure Developers Ltd.,IRB,Construction,57,Fairly valued,17.3,19.0,9.1,2,No,No,2026-11-29
+Vardhman Textiles Ltd.,VTL,Textiles,57,Fairly valued,527.0,549.5,4.1,0,No,No,2026-11-29
+Kec International Ltd.,KEC,Construction,57,Fairly valued,292.0,301.1,3.0,2,No,No,2026-11-29
+E.I.D. Parry (India) Ltd.,EIDPARRY,Fast Moving Consumer Goods,57,Fairly valued,667.0,645.7,-3.3,1,No,No,2026-11-29
+Birlasoft Ltd.,BSOFT,Information Technology,57,Fairly valued,299.0,283.0,-5.6,0,No,No,2026-11-29
+Mahanagar Gas Ltd.,MGL,Oil Gas & Consumable Fuels,57,Fairly valued,1077.0,1010.7,-6.6,0,No,No,2026-11-29
+CIE Automotive India Ltd.,CIEINDIA,Automobile and Auto Components,57,Fairly valued,373.0,334.5,-11.5,0,No,No,2026-11-29
+Jindal Saw Ltd.,JINDALSAW,Capital Goods,57,Expensive,239.0,194.9,-22.7,1,No,No,2026-11-29
+Deepak Fertilisers & Petrochemicals Corp. Ltd.,DEEPAKFERT,Chemicals,57,Expensive,1447.0,1116.4,-29.6,1,No,No,2026-11-29
+Techno Electric & Engineering Company Ltd.,TECHNOE,Construction,57,Expensive,895.0,592.4,-51.1,1,No,No,2026-11-29
+MRF Ltd.,MRF,Automobile and Auto Components,57,Expensive,128000.0,79661.1,-60.7,0,No,No,2026-11-29
+Tata Power Co. Ltd.,TATAPOWER,Power,57,Expensive,320.0,198.3,-61.4,2,No,No,2026-11-29
+JSW Steel Ltd.,JSWSTEEL,Metals & Mining,57,Expensive,1321.0,817.3,-61.6,0,No,No,2026-11-29
+Avanti Feeds Ltd.,AVANTIFEED,Fast Moving Consumer Goods,57,Expensive,711.0,432.2,-64.5,0,No,No,2026-11-29
+Godrej Industries Ltd.,GODREJIND,Diversified,57,Expensive,1048.0,603.2,-73.7,3,No,No,2026-11-29
+Jubilant Ingrevia Ltd.,JUBLINGREA,Chemicals,57,Expensive,567.0,325.1,-74.4,0,No,No,2026-11-29
+Infosys Ltd.,INFY,Information Technology,57,Expensive,1151.0,653.4,-76.1,0,No,No,2026-11-29
+Anant Raj Ltd.,ANANTRAJ,Realty,57,Expensive,447.0,250.6,-78.4,1,No,No,2026-11-29
+Ceat Ltd.,CEATLTD,Automobile and Auto Components,57,Expensive,3552.0,1975.8,-79.8,0,No,No,2026-11-29
+Hindustan Petroleum Corporation Ltd.,HINDPETRO,Oil Gas & Consumable Fuels,57,Expensive,386.0,194.0,-98.9,0,No,No,2026-11-29
+Lloyds Metals And Energy Ltd.,LLOYDSME,Metals & Mining,57,Expensive,1557.0,777.3,-100.3,0,No,No,2026-11-29
+MphasiS Ltd.,MPHASIS,Information Technology,57,Expensive,2441.0,1161.5,-110.2,1,No,No,2026-11-29
+HCL Technologies Ltd.,HCLTECH,Information Technology,57,Expensive,1424.0,664.8,-114.2,0,No,No,2026-11-29
+Alkem Laboratories Ltd.,ALKEM,Healthcare,57,Expensive,5130.0,2247.6,-128.2,0,No,No,2026-11-29
+Maruti Suzuki India Ltd.,MARUTI,Automobile and Auto Components,57,Expensive,13765.0,5774.7,-138.4,0,No,No,2026-11-29
+Tata Consultancy Services Ltd.,TCS,Information Technology,57,Expensive,2572.0,1058.3,-143.0,0,No,No,2026-11-29
+Force Motors Ltd.,FORCEMOT,Automobile and Auto Components,57,Expensive,20179.0,7916.7,-154.9,0,No,No,2026-11-29
+Kirloskar Brothers Ltd.,KIRLOSBROS,Capital Goods,57,Expensive,1561.0,611.9,-155.1,0,No,No,2026-11-29
+Emami Ltd.,EMAMILTD,Fast Moving Consumer Goods,57,Expensive,414.0,161.3,-156.7,0,No,No,2026-11-29
+KEI Industries Ltd.,KEI,Capital Goods,57,Expensive,3754.0,1367.7,-174.5,0,No,No,2026-11-29
+Kajaria Ceramics Ltd.,KAJARIACER,Consumer Durables,57,Expensive,1205.0,416.2,-189.5,0,No,No,2026-11-29
+L&T Technology Services Ltd.,LTTS,Information Technology,57,Expensive,4227.0,1403.6,-201.2,0,No,No,2026-11-29
+Aegis Logistics Ltd.,AEGISLOG,Oil Gas & Consumable Fuels,57,Expensive,1298.0,387.3,-235.2,1,No,No,2026-11-29
+JSW Infrastructure Ltd.,JSWINFRA,Services,57,Expensive,356.0,106.1,-235.5,1,No,No,2026-11-29
+K.P.R. Mill Ltd.,KPRMILL,Textiles,57,Expensive,1217.0,353.0,-244.8,0,No,No,2026-11-29
+Hyundai Motor India Ltd.,HYUNDAI,Automobile and Auto Components,57,Expensive,2006.0,564.1,-255.6,0,No,No,2026-11-29
+Ajanta Pharmaceuticals Ltd.,AJANTPHARM,Healthcare,57,Expensive,3361.0,941.3,-257.1,0,No,No,2026-11-29
+Vishal Mega Mart Ltd.,VMM,Consumer Services,57,Expensive,96.2,26.9,-257.4,1,No,No,2026-11-29
+KSB Ltd.,KSB,Capital Goods,57,Expensive,643.0,179.5,-258.3,0,No,No,2026-11-29
+ZF Commercial Vehicle Control Systems India Ltd.,ZFCVINDIA,Automobile and Auto Components,57,Expensive,2187.0,595.0,-267.6,0,No,No,2026-11-29
+Havells India Ltd.,HAVELLS,Consumer Durables,57,Expensive,1142.0,308.2,-270.5,0,No,No,2026-11-29
+Emcure Pharmaceuticals Ltd.,EMCURE,Healthcare,57,Expensive,2309.0,609.8,-278.7,0,No,No,2026-11-29
+Tata Technologies Ltd.,TATATECH,Information Technology,57,Expensive,705.0,185.3,-280.4,0,No,No,2026-11-29
+Privi Speciality Chemicals Ltd.,PRIVISCL,Chemicals,57,Expensive,3666.0,930.4,-294.0,1,No,No,2026-11-29
+Triveni Turbine Ltd.,TRITURBINE,Capital Goods,57,Expensive,455.0,101.5,-348.3,0,No,No,2026-11-29
+Bharat Electronics Ltd.,BEL,Capital Goods,57,Expensive,411.0,84.0,-389.0,1,No,No,2026-11-29
+UNO Minda Ltd.,UNOMINDA,Automobile and Auto Components,57,Expensive,1354.0,259.4,-422.0,0,No,No,2026-11-29
+Zen Technologies Ltd.,ZENTEC,Capital Goods,57,Expensive,1793.0,341.3,-425.4,2,No,No,2026-11-29
+Persistent Systems Ltd.,PERSISTENT,Information Technology,57,Expensive,6320.0,1175.3,-437.7,0,No,No,2026-11-29
+Dr. Lal Path Labs Ltd.,LALPATHLAB,Healthcare,57,Expensive,1983.0,364.7,-443.7,0,No,No,2026-11-29
+Siemens Ltd.,SIEMENS,Capital Goods,57,Expensive,3595.0,654.3,-449.5,1,No,No,2026-11-29
+Blue Star Ltd.,BLUESTARCO,Consumer Durables,57,Expensive,1735.0,315.7,-449.6,0,No,No,2026-11-29
+Navin Fluorine International Ltd.,NAVINFLUOR,Chemicals,57,Expensive,10456.0,1868.9,-459.5,0,No,No,2026-11-29
+Cummins India Ltd.,CUMMINSIND,Capital Goods,57,Expensive,4206.0,750.8,-460.2,0,No,No,2026-11-29
+Neuland Laboratories Ltd.,NEULANDLAB,Healthcare,57,Expensive,21435.0,3542.5,-505.1,0,No,No,2026-11-29
+Pidilite Industries Ltd.,PIDILITIND,Chemicals,57,Expensive,1595.0,255.4,-524.4,0,No,No,2026-11-29
+Torrent Pharmaceuticals Ltd.,TORNTPHARM,Healthcare,57,Expensive,5034.0,787.6,-539.2,1,No,No,2026-11-29
+Gabriel India Ltd.,GABRIEL,Automobile and Auto Components,57,Expensive,1547.0,239.7,-545.5,0,No,No,2026-11-29
+INOX India Ltd.,INOXINDIA,Capital Goods,57,Expensive,2139.0,297.1,-619.9,0,No,No,2026-11-29
+Vijaya Diagnostic Centre Ltd.,VIJAYA,Healthcare,57,Expensive,1552.0,214.1,-625.1,0,No,No,2026-11-29
+Radico Khaitan Ltd,RADICO,Fast Moving Consumer Goods,57,Expensive,4647.0,608.0,-664.3,0,No,No,2026-11-29
+Acutaas Chemicals Ltd.,ACUTAAS,Healthcare,57,Expensive,4075.0,523.3,-678.7,0,No,No,2026-11-29
+Sai Life Sciences Ltd.,SAILIFE,Healthcare,57,Expensive,1806.0,227.2,-695.0,0,No,No,2026-11-29
+Allied Blenders and Distillers Ltd.,ABDL,Fast Moving Consumer Goods,57,Expensive,838.0,104.2,-704.5,1,No,No,2026-11-29
+Anthem Biosciences Ltd.,ANTHEM,Healthcare,57,Expensive,984.0,121.1,-712.3,1,No,No,2026-11-29
+Solar Industries India Ltd.,SOLARINDS,Chemicals,57,Expensive,19450.0,2184.0,-790.6,0,No,No,2026-11-29
+Rubicon Research Ltd.,RUBICON,Healthcare,57,Expensive,1869.0,194.4,-861.7,0,No,No,2026-11-29
+Nestle India Ltd.,NESTLEIND,Fast Moving Consumer Goods,57,Expensive,1317.0,117.9,-1016.6,0,No,No,2026-11-29
+FSN E-Commerce Ventures Ltd.,NYKAA,Consumer Services,57,Expensive,351.0,12.3,-2759.7,0,No,No,2026-11-29
+Tata Elxsi Ltd.,TATAELXSI,Information Technology,57,Expensive,3877.0,129.4,-2895.9,0,No,No,2026-11-29
+Cupid Ltd.,CUPID,Fast Moving Consumer Goods,57,Expensive,390.0,10.9,-3475.3,1,No,No,2026-11-29
+Swan Corp Ltd.,SWANCORP,Chemicals,43,Undervalued,228.0,360.3,36.7,3,No,No,2026-11-29
+GAIL (India) Ltd.,GAIL,Oil Gas & Consumable Fuels,43,Undervalued,185.0,252.1,26.6,1,No,No,2026-11-29
+Tata Motors Passenger Vehicles Ltd.,TMPV,Automobile and Auto Components,43,Fairly valued,258.0,287.6,10.3,0,No,No,2026-11-29
+ACC Ltd.,ACC,Construction Materials,43,Fairly valued,1251.0,1100.3,-13.7,1,No,No,2026-11-29
+Sun TV Network Ltd.,SUNTV,Media Entertainment & Publication,43,Fairly valued,641.0,556.2,-15.3,0,No,No,2026-11-29
+Amara Raja Energy & Mobility Ltd.,ARE&M,Automobile and Auto Components,43,Fairly valued,729.0,624.1,-16.8,0,No,No,2026-11-29
+SJVN Ltd.,SJVN,Power,43,Fairly valued,55.0,46.4,-18.5,3,No,No,2026-11-29
+Wipro Ltd.,WIPRO,Information Technology,43,Expensive,192.0,154.6,-24.2,0,No,No,2026-11-29
+Indraprastha Gas Ltd.,IGL,Oil Gas & Consumable Fuels,43,Expensive,147.0,115.4,-27.3,0,No,No,2026-11-29
+AWL Agri Business Ltd.,AWL,Fast Moving Consumer Goods,43,Expensive,169.0,130.2,-29.8,1,No,No,2026-11-29
+Godawari Power & Ispat Ltd.,GPIL,Capital Goods,43,Expensive,211.0,151.1,-39.7,0,No,No,2026-11-29
+Reliance Industries Ltd.,RELIANCE,Oil Gas & Consumable Fuels,43,Expensive,1383.0,976.0,-41.7,0,No,No,2026-11-29
+Kalpataru Projects International Ltd.,KPIL,Construction,43,Expensive,1324.0,871.4,-51.9,0,No,No,2026-11-29
+Intellect Design Arena Ltd.,INTELLECT,Information Technology,43,Expensive,584.0,375.4,-55.6,0,No,No,2026-11-29
+Finolex Cables Ltd.,FINCABLES,Capital Goods,43,Expensive,1184.0,753.4,-57.2,1,No,No,2026-11-29
+Brookfield India Real Estate Trust,BIRET,Realty,43,Expensive,319.0,195.9,-62.8,1,No,No,2026-11-29
+Container Corporation of India Ltd.,CONCOR,Services,43,Expensive,421.0,251.8,-67.2,0,No,No,2026-11-29
+Torrent Power Ltd.,TORNTPOWER,Power,43,Expensive,1152.0,671.1,-71.7,0,No,No,2026-11-29
+RITES Ltd.,RITES,Construction,43,Expensive,188.0,102.4,-83.6,0,No,No,2026-11-29
+JSW Energy Ltd.,JSWENERGY,Power,43,Expensive,485.0,240.6,-101.6,2,No,No,2026-11-29
+ITC Ltd.,ITC,Fast Moving Consumer Goods,43,Expensive,305.0,139.2,-119.2,1,No,No,2026-11-29
+EIH Ltd.,EIHOTEL,Consumer Services,43,Expensive,338.0,153.6,-120.0,0,No,No,2026-11-29
+Crompton Greaves Consumer Electricals Ltd.,CROMPTON,Consumer Durables,43,Expensive,211.0,89.5,-135.7,1,No,No,2026-11-29
+Adani Ports and Special Economic Zone Ltd.,ADANIPORTS,Services,43,Expensive,1880.0,774.6,-142.7,0,No,No,2026-11-29
+Clean Science and Technology Ltd.,CLEAN,Chemicals,43,Expensive,685.0,278.5,-146.0,0,No,No,2026-11-29
+Larsen & Toubro Ltd.,LT,Construction,43,Expensive,4108.0,1593.1,-157.9,0,No,No,2026-11-29
+Jain Resource Recycling Ltd.,JAINREC,Metals & Mining,43,Expensive,280.0,107.7,-160.0,1,No,No,2026-11-29
+Fractal Analytics Ltd.,FRACTAL,Information Technology,43,Expensive,809.0,309.6,-161.3,0,No,No,2026-11-29
+Coromandel International Ltd.,COROMANDEL,Chemicals,43,Expensive,1960.0,744.5,-163.3,0,No,No,2026-11-29
+Ashok Leyland Ltd.,ASHOKLEY,Capital Goods,43,Expensive,151.0,57.0,-164.8,3,No,No,2026-11-29
+Ipca Laboratories Ltd.,IPCALAB,Healthcare,43,Expensive,1783.0,661.0,-169.7,0,No,No,2026-11-29
+Endurance Technologies Ltd.,ENDURANCE,Automobile and Auto Components,43,Expensive,2587.0,909.1,-184.6,0,No,No,2026-11-29
+Minda Corporation Ltd.,MINDACORP,Automobile and Auto Components,43,Expensive,712.0,228.6,-211.4,0,No,No,2026-11-29
+Tata Motors Ltd.,TMCV,Capital Goods,43,Expensive,425.0,134.6,-215.7,0,No,No,2026-11-29
+Supreme Industries Ltd.,SUPREMEIND,Capital Goods,43,Expensive,3200.0,1003.0,-219.0,0,No,No,2026-11-29
+Oracle Financial Services Software Ltd.,OFSS,Information Technology,43,Expensive,9250.0,2851.6,-224.4,0,No,No,2026-11-29
+J.K. Cement Ltd.,JKCEMENT,Construction Materials,43,Expensive,5470.0,1655.6,-230.4,0,No,No,2026-11-29
+Kaynes Technology India Ltd.,KAYNES,Capital Goods,43,Expensive,2725.0,808.2,-237.2,1,No,No,2026-11-29
+Affle 3i Ltd.,AFFLE,Information Technology,43,Expensive,1644.0,482.8,-240.5,0,No,No,2026-11-29
+Hindustan Aeronautics Ltd.,HAL,Capital Goods,43,Expensive,5074.0,1456.7,-248.3,0,No,No,2026-11-29
+Bharti Airtel Ltd.,BHARTIARTL,Telecommunication,43,Expensive,2068.0,552.2,-274.5,0,No,No,2026-11-29
+Kirloskar Oil Eng Ltd.,KIRLOSENG,Capital Goods,43,Expensive,1771.0,465.6,-280.4,2,No,No,2026-11-29
+Tube Investments of India Ltd.,TIINDIA,Automobile and Auto Components,43,Expensive,2243.0,579.4,-287.2,0,No,No,2026-11-29
+Berger Paints India Ltd.,BERGEPAINT,Consumer Durables,43,Expensive,467.0,120.5,-287.4,0,No,No,2026-11-29
+Narayana Hrudayalaya Ltd.,NH,Healthcare,43,Expensive,1962.0,494.1,-297.1,0,No,No,2026-11-29
+Timken India Ltd.,TIMKEN,Capital Goods,43,Expensive,3084.0,751.8,-310.2,0,No,No,2026-11-29
+PG Electroplast Ltd.,PGEL,Consumer Durables,43,Expensive,571.0,136.7,-317.6,2,No,No,2026-11-29
+Kalyan Jewellers India Ltd.,KALYANKJIL,Consumer Durables,43,Expensive,660.0,148.5,-344.4,0,No,No,2026-11-29
+Hindustan Unilever Ltd.,HINDUNILVR,Fast Moving Consumer Goods,43,Expensive,2117.0,472.4,-348.2,0,No,No,2026-11-29
+TBO Tek Ltd.,TBOTEK,Consumer Services,43,Expensive,1476.0,306.9,-380.9,0,No,No,2026-11-29
+Phoenix Mills Ltd.,PHOENIXLTD,Realty,43,Expensive,2230.0,459.0,-385.9,0,No,No,2026-11-29
+Black Box Ltd.,BBOX,Information Technology,43,Expensive,861.0,174.5,-393.4,1,No,No,2026-11-29
+Asian Paints Ltd.,ASIANPAINT,Consumer Durables,43,Expensive,2533.0,513.3,-393.5,0,No,No,2026-11-29
+Indian Hotels Co. Ltd.,INDHOTEL,Consumer Services,43,Expensive,885.0,174.6,-407.0,0,No,No,2026-11-29
+Syrma SGS Technology Ltd.,SYRMA,Capital Goods,43,Expensive,1502.0,279.8,-436.8,0,No,No,2026-11-29
+Avenue Supermarts Ltd.,DMART,Consumer Services,43,Expensive,3541.0,655.8,-439.9,0,No,No,2026-11-29
+Honasa Consumer Ltd.,HONASA,Fast Moving Consumer Goods,43,Expensive,513.0,94.9,-440.4,0,No,No,2026-11-29
+United Spirits Ltd.,UNITDSPR,Fast Moving Consumer Goods,43,Expensive,1476.0,264.8,-457.4,0,No,No,2026-11-29
+DOMS Industries Ltd.,DOMS,Fast Moving Consumer Goods,43,Expensive,2283.0,399.2,-471.8,1,No,No,2026-11-29
+Jubilant Foodworks Ltd.,JUBLFOOD,Consumer Services,43,Expensive,423.0,70.5,-500.0,1,No,No,2026-11-29
+Jyoti CNC Automation Ltd.,JYOTICNC,Capital Goods,43,Expensive,1059.0,169.5,-524.9,1,No,No,2026-11-29
+Glaxosmithkline Pharmaceuticals Ltd.,GLAXO,Healthcare,43,Expensive,2770.0,408.8,-577.6,0,No,No,2026-11-29
+CG Power and Industrial Solutions Ltd.,CGPOWER,Capital Goods,43,Expensive,793.0,105.2,-653.5,0,No,No,2026-11-29
+Marico Ltd.,MARICO,Fast Moving Consumer Goods,43,Expensive,922.0,112.7,-717.7,0,No,No,2026-11-29
+Linde India Ltd.,LINDEINDIA,Chemicals,43,Expensive,6983.0,821.2,-750.4,0,No,No,2026-11-29
+Trent Ltd.,TRENT,Consumer Services,43,Expensive,3273.0,343.5,-852.7,0,No,No,2026-11-29
+MTAR Technologies Ltd.,MTARTECH,Capital Goods,43,Expensive,5800.0,515.7,-1024.6,0,No,No,2026-11-29
+Central Bank of India,CENTRALBK,Financial Services,40,Undervalued,33.0,74.2,55.5,1,No,No,2026-11-29
+JM Financial Ltd.,JMFINANCIL,Financial Services,40,Undervalued,113.0,166.9,32.3,0,No,No,2026-11-29
+Yes Bank Ltd.,YESBANK,Financial Services,40,Undervalued,17.8,22.6,21.3,0,No,No,2026-11-29
+Manappuram Finance Ltd.,MANAPPURAM,Financial Services,40,Fairly valued,278.0,290.9,4.4,0,No,No,2026-11-29
+IndusInd Bank Ltd.,INDUSINDBK,Financial Services,40,Fairly valued,958.0,867.8,-10.4,1,No,No,2026-11-29
+UTI Asset Management Company Ltd.,UTIAMC,Financial Services,40,Expensive,857.0,576.5,-48.7,1,No,No,2026-11-29
+RBL Bank Ltd.,RBLBANK,Financial Services,40,Expensive,390.0,220.6,-76.8,0,No,No,2026-11-29
+Motilal Oswal Financial Services Ltd.,MOTILALOFS,Financial Services,40,Expensive,1222.0,508.8,-140.2,1,No,No,2026-11-29
+Nuvama Wealth Management Ltd.,NUVAMA,Financial Services,40,Expensive,1835.0,584.0,-214.2,0,No,No,2026-11-29
+Kfin Technologies Ltd.,KFINTECH,Financial Services,40,Expensive,989.0,209.2,-372.8,1,No,No,2026-11-29
+Bajaj Housing Finance Ltd.,BAJAJHFL,Financial Services,40,Unknown,,,,0,No,No,2026-11-29
+Can Fin Homes Ltd.,CANFINHOME,Financial Services,40,Unknown,,,,0,No,No,2026-11-29
+City Union Bank Ltd.,CUB,Financial Services,40,Unknown,,,,0,No,No,2026-11-29
+HDB Financial Services Ltd.,HDBFS,Financial Services,40,Unknown,550.0,,,0,No,No,2026-11-29
+Home First Finance Company India Ltd.,HOMEFIRST,Financial Services,40,Unknown,,,,1,No,No,2026-11-29
+ICICI Lombard General Insurance Company Ltd.,ICICIGI,Financial Services,40,Unknown,,,,0,No,No,2026-11-29
+Karur Vysya Bank Ltd.,KARURVYSYA,Financial Services,40,Unknown,,,,0,No,No,2026-11-29
+SBI Cards and Payment Services Ltd.,SBICARD,Financial Services,40,Unknown,,,,0,No,No,2026-11-29
+Steel Authority of India Ltd.,SAIL,Metals & Mining,29,Undervalued,164.0,222.1,26.1,0,No,No,2026-11-29
+Vedanta Oil and Gas Ltd.,VOGL,Oil Gas & Consumable Fuels,29,Undervalued,29.4,39.2,25.1,0,No,No,2026-11-29
+CESC Ltd.,CESC,Power,29,Fairly valued,127.0,157.1,19.1,2,No,No,2026-11-29
+NHPC Ltd.,NHPC,Power,29,Fairly valued,75.6,64.8,-16.6,2,No,No,2026-11-29
+IRCON International Ltd.,IRCON,Construction,29,Expensive,111.0,91.7,-21.1,2,No,No,2026-11-29
+Power Grid Corporation of India Ltd.,POWERGRID,Power,29,Expensive,268.0,212.2,-26.3,0,No,No,2026-11-29
+Inox Wind Ltd.,INOXWIND,Capital Goods,29,Expensive,53.4,39.9,-33.7,1,No,No,2026-11-29
+Atul Ltd.,ATUL,Chemicals,29,Expensive,5160.0,3630.1,-42.1,0,No,No,2026-11-29
+Gujarat Mineral Development Corporation Ltd.,GMDCLTD,Metals & Mining,29,Expensive,466.0,314.1,-48.4,0,No,No,2026-11-29
+Ambuja Cements Ltd.,AMBUJACEM,Construction Materials,29,Expensive,385.0,256.1,-50.3,0,No,No,2026-11-29
+JSW Cement Ltd.,JSWCEMENT,Construction Materials,29,Expensive,124.0,80.6,-53.9,0,No,No,2026-11-29
+Vedanta Aluminium Metal Ltd.,VAML,Metals & Mining,29,Expensive,370.0,225.4,-64.2,0,No,No,2026-11-29
+Deepak Nitrite Ltd.,DEEPAKNTR,Chemicals,29,Expensive,1539.0,916.1,-68.0,1,No,No,2026-11-29
+Aarti Industries Ltd.,AARTIIND,Chemicals,29,Expensive,438.0,255.1,-71.7,0,No,No,2026-11-29
+Patanjali Foods Ltd.,PATANJALI,Fast Moving Consumer Goods,29,Expensive,400.0,230.5,-73.5,1,No,No,2026-11-29
+Shyam Metalics and Energy Ltd.,SHYAMMETL,Capital Goods,29,Expensive,1305.0,694.6,-87.9,0,No,No,2026-11-29
+Brigade Enterprises Ltd.,BRIGADE,Realty,29,Expensive,618.0,328.0,-88.4,0,No,No,2026-11-29
+HEG Advanced Materials Ltd.,HEGAM,Capital Goods,29,Expensive,286.0,136.9,-108.9,0,No,No,2026-11-29
+Granules India Ltd.,GRANULES,Healthcare,29,Expensive,826.0,373.5,-121.1,0,No,No,2026-11-29
+Dr. Reddy's Laboratories Ltd.,DRREDDY,Healthcare,29,Expensive,1382.0,592.4,-133.3,1,No,No,2026-11-29
+Cipla Ltd.,CIPLA,Healthcare,29,Expensive,1440.0,615.2,-134.1,1,No,No,2026-11-29
+Samvardhana Motherson International Ltd.,MOTHERSON,Automobile and Auto Components,29,Expensive,162.0,66.7,-142.8,0,No,No,2026-11-29
+Sumitomo Chemical India Ltd.,SUMICHEM,Chemicals,29,Expensive,332.0,135.6,-144.8,0,No,No,2026-11-29
+Zydus Wellness Ltd.,ZYDUSWELL,Fast Moving Consumer Goods,29,Expensive,450.0,181.8,-147.6,1,No,No,2026-11-29
+Belrise Industries Ltd.,BELRISE,Automobile and Auto Components,29,Expensive,241.0,96.5,-149.7,1,No,No,2026-11-29
+ACME Solar Holdings Ltd.,ACMESOLAR,Power,29,Expensive,426.0,167.9,-153.7,3,No,No,2026-11-29
+Jupiter Wagons Ltd.,JWL,Capital Goods,29,Expensive,225.0,80.3,-180.3,2,No,No,2026-11-29
+Tech Mahindra Ltd.,TECHM,Information Technology,29,Expensive,1814.0,630.6,-187.7,0,No,No,2026-11-29
+DLF Ltd.,DLF,Realty,29,Expensive,805.0,277.1,-190.5,0,No,No,2026-11-29
+Railtel Corporation Of India Ltd.,RAILTEL,Telecommunication,29,Expensive,247.0,84.1,-193.7,0,No,No,2026-11-29
+Sobha Ltd.,SOBHA,Realty,29,Expensive,1286.0,421.9,-204.8,1,No,No,2026-11-29
+Concord Biotech Ltd.,CONCORDBIO,Healthcare,29,Expensive,549.0,174.2,-215.2,1,No,No,2026-11-29
+Dabur India Ltd.,DABUR,Fast Moving Consumer Goods,29,Expensive,413.0,129.3,-219.3,0,No,No,2026-11-29
+Gland Pharma Ltd.,GLAND,Healthcare,29,Expensive,3362.0,1051.9,-219.6,1,No,No,2026-11-29
+Adani Energy Solutions Ltd.,ADANIENSOL,Power,29,Expensive,1337.0,417.9,-219.9,2,No,No,2026-11-29
+Cochin Shipyard Ltd.,COCHINSHIP,Capital Goods,29,Expensive,1126.0,351.8,-220.1,2,No,No,2026-11-29
+Lemon Tree Hotels Ltd.,LEMONTREE,Consumer Services,29,Expensive,124.0,37.9,-227.1,0,No,No,2026-11-29
+Anupam Rasayan India Ltd.,ANURAS,Chemicals,29,Expensive,1322.0,397.3,-232.8,0,No,No,2026-11-29
+Clean Max Enviro Energy Solutions Ltd.,CLEANMAX,Power,29,Expensive,1251.0,374.9,-233.7,2,No,No,2026-11-29
+Cartrade Tech Ltd.,CARTRADE,Consumer Services,29,Expensive,2584.0,771.8,-234.8,0,No,No,2026-11-29
+Poly Medicure Ltd.,POLYMED,Healthcare,29,Expensive,1619.0,475.4,-240.6,0,No,No,2026-11-29
+Glenmark Pharmaceuticals Ltd.,GLENMARK,Healthcare,29,Expensive,2835.0,800.7,-254.1,0,No,No,2026-11-29
+Ramkrishna Forgings Ltd.,RKFORGE,Automobile and Auto Components,29,Expensive,781.0,214.2,-264.6,2,No,No,2026-11-29
+Godrej Consumer Products Ltd.,GODREJCP,Fast Moving Consumer Goods,29,Expensive,919.0,239.6,-283.5,0,No,No,2026-11-29
+Craftsman Automation Ltd.,CRAFTSMAN,Automobile and Auto Components,29,Expensive,12005.0,3100.6,-287.2,1,No,No,2026-11-29
+Tata Consumer Products Ltd.,TATACONSUM,Fast Moving Consumer Goods,29,Expensive,1155.0,295.2,-291.3,0,No,No,2026-11-29
+Thermax Ltd.,THERMAX,Capital Goods,29,Expensive,2722.0,688.1,-295.6,0,No,No,2026-11-29
+Asahi India Glass Ltd.,ASAHIINDIA,Automobile and Auto Components,29,Expensive,1158.0,284.8,-306.6,0,No,No,2026-11-29
+Adani Enterprises Ltd.,ADANIENT,Metals & Mining,29,Expensive,2640.0,622.4,-324.1,1,No,No,2026-11-29
+Astral Ltd.,ASTRAL,Capital Goods,29,Expensive,1262.0,279.8,-351.0,0,No,No,2026-11-29
+United Breweries Ltd.,UBL,Fast Moving Consumer Goods,29,Expensive,1276.0,252.3,-405.8,0,No,No,2026-11-29
+Sona BLW Precision Forgings Ltd.,SONACOMS,Automobile and Auto Components,29,Expensive,879.0,169.6,-418.2,0,No,No,2026-11-29
+Sansera Engineering Ltd.,SANSERA,Automobile and Auto Components,29,Expensive,4742.0,878.8,-439.6,0,No,No,2026-11-29
+Prime Focus Ltd.,PFOCUS,Media Entertainment & Publication,29,Expensive,238.0,42.0,-467.1,2,No,No,2026-11-29
+Amber Enterprises India Ltd.,AMBER,Consumer Durables,29,Expensive,6769.0,1152.3,-487.4,0,No,No,2026-11-29
+Aether Industries Ltd.,AETHER,Chemicals,29,Expensive,1761.0,288.5,-510.3,1,No,No,2026-11-29
+Adani Total Gas Ltd.,ATGL,Oil Gas & Consumable Fuels,29,Expensive,548.0,78.6,-596.8,0,No,No,2026-11-29
+Azad Engineering Ltd.,AZAD,Capital Goods,29,Expensive,2406.0,344.0,-599.4,1,No,No,2026-11-29
+Adani Green Energy Ltd.,ADANIGREEN,Power,29,Expensive,1328.0,186.9,-610.4,2,No,No,2026-11-29
+Britannia Industries Ltd.,BRITANNIA,Fast Moving Consumer Goods,29,Expensive,5065.0,662.5,-664.5,0,No,No,2026-11-29
+ABB India Ltd.,ABB,Capital Goods,29,Expensive,7060.0,857.8,-723.0,0,No,No,2026-11-29
+Divi's Laboratories Ltd.,DIVISLAB,Healthcare,29,Expensive,11560.0,1401.4,-724.9,0,No,No,2026-11-29
+Lenskart Solutions Ltd.,LENSKART,Consumer Services,29,Expensive,718.0,73.6,-876.0,0,No,No,2026-11-29
+Laurus Labs Ltd.,LAURUSLABS,Healthcare,29,Expensive,2504.0,250.0,-901.8,0,No,No,2026-11-29
+PTC Industries Ltd.,PTCIL,Capital Goods,29,Expensive,25460.0,1447.0,-1659.5,2,No,No,2026-11-29
+Colgate Palmolive (India) Ltd.,COLPAL,Fast Moving Consumer Goods,29,Expensive,1770.0,65.9,-2586.4,0,No,No,2026-11-29
+Castrol India Ltd.,CASTROLIND,Oil Gas & Consumable Fuels,29,Unknown,,,,0,No,No,2026-11-29
+Central Mine Planning & Design Institute Ltd.,CMPDI,Services,29,Unknown,184.0,,,0,No,No,2026-11-29
+Data Patterns (India) Ltd.,DATAPATTNS,Capital Goods,29,Unknown,,,,1,No,No,2026-11-29
+Garden Reach Shipbuilders & Engineers Ltd.,GRSE,Capital Goods,29,Unknown,,,,1,No,No,2026-11-29
+Hitachi Energy India Ltd.,POWERINDIA,Capital Goods,29,Unknown,,,,0,No,No,2026-11-29
+Netweb Technologies India Ltd.,NETWEB,Information Technology,29,Unknown,,,,2,No,No,2026-11-29
+Page Industries Ltd.,PAGEIND,Textiles,29,Unknown,,,,0,No,No,2026-11-29
+Thangamayil Jewellery Ltd.,THANGAMAYL,Consumer Durables,29,Unknown,,,,1,No,No,2026-11-29
+Piramal Finance Ltd.,PIRAMALFIN,Financial Services,20,Expensive,1938.0,847.0,-128.8,0,No,No,2026-11-29
+IFCI Ltd.,IFCI,Financial Services,20,Expensive,58.5,25.4,-130.3,0,No,No,2026-11-29
+Poonawalla Fincorp Ltd.,POONAWALLA,Financial Services,20,Expensive,495.0,208.2,-137.8,1,No,No,2026-11-29
+ICICI Life Insurance Ltd.,ICICILIFE,Financial Services,20,Expensive,468.0,153.2,-205.6,0,No,No,2026-11-29
+Pine Labs Ltd.,PINELABS,Financial Services,20,Expensive,164.0,40.5,-304.6,0,No,No,2026-11-29
+PB Fintech Ltd.,POLICYBZR,Financial Services,20,Expensive,1186.0,255.8,-363.6,0,No,No,2026-11-29
+Billionbrains Garage Ventures Ltd.,GROWW,Financial Services,20,Expensive,222.0,42.1,-427.0,0,No,No,2026-11-29
+One 97 Communications Ltd.,PAYTM,Financial Services,20,Expensive,1742.0,276.3,-530.5,0,No,No,2026-11-29
+AU Small Finance Bank Ltd.,AUBANK,Financial Services,20,Unknown,985.0,,,0,No,No,2026-11-29
+Bandhan Bank Ltd.,BANDHANBNK,Financial Services,20,Unknown,,,,2,No,No,2026-11-29
+Five-Star Business Finance Ltd.,FIVESTAR,Financial Services,20,Unknown,401.0,,,0,No,No,2026-11-29
+Indian Railway Finance Corporation Ltd.,IRFC,Financial Services,20,Unknown,,,,1,No,No,2026-11-29
+Sammaan Capital Ltd.,SAMMAANCAP,Financial Services,20,Unknown,122.0,,,0,No,No,2026-11-29
+Star Health and Allied Insurance Company Ltd.,STARHEALTH,Financial Services,20,Unknown,,,,0,No,No,2026-11-29
+The New India Assurance Company Ltd.,NIACL,Financial Services,20,Unknown,149.0,,,0,No,No,2026-11-29
+Zee Entertainment Enterprises Ltd.,ZEEL,Media Entertainment & Publication,14,Fairly valued,67.1,73.5,8.6,1,No,No,2026-11-29
+Tata Steel Ltd.,TATASTEEL,Metals & Mining,14,Expensive,164.0,133.5,-22.8,0,No,No,2026-11-29
+UPL Ltd.,UPL,Chemicals,14,Expensive,564.0,458.8,-22.9,1,No,No,2026-11-29
+Nuvoco Vistas Corporation Ltd.,NUVOCO,Construction Materials,14,Expensive,360.0,273.6,-31.6,0,No,No,2026-11-29
+Sagility Ltd.,SAGILITY,Information Technology,14,Expensive,46.6,33.3,-39.9,1,No,No,2026-11-29
+Dalmia Bharat Ltd.,DALBHARAT,Construction Materials,14,Expensive,1487.0,1057.2,-40.7,0,No,No,2026-11-29
+Trident Ltd.,TRIDENT,Textiles,14,Expensive,23.7,14.2,-66.6,0,No,No,2026-11-29
+PI Industries Ltd.,PIIND,Chemicals,14,Expensive,1606.0,942.7,-70.4,1,No,No,2026-11-29
+RHI MAGNESITA INDIA LTD.,RHIM,Capital Goods,14,Expensive,345.0,201.3,-71.3,1,No,No,2026-11-29
+Aurobindo Pharma Ltd.,AUROPHARMA,Healthcare,14,Expensive,1792.0,1042.8,-71.8,0,No,No,2026-11-29
+PVR INOX Ltd.,PVRINOX,Media Entertainment & Publication,14,Expensive,1679.0,915.0,-83.5,1,No,No,2026-11-29
+Cyient Ltd.,CYIENT,Information Technology,14,Expensive,1157.0,618.9,-87.0,1,No,No,2026-11-29
+Exide Industries Ltd.,EXIDEIND,Automobile and Auto Components,14,Expensive,399.0,213.2,-87.2,0,No,No,2026-11-29
+Info Edge (India) Ltd.,NAUKRI,Consumer Services,14,Expensive,1204.0,639.9,-88.1,0,No,No,2026-11-29
+Grasim Industries Ltd.,GRASIM,Construction Materials,14,Expensive,3124.0,1652.3,-89.1,3,No,No,2026-11-29
+EMBASSY OFFICE PARKS REIT,EMBASSY,Realty,14,Expensive,424.0,208.3,-103.5,2,No,No,2026-11-29
+PCBL Chemical Ltd.,PCBL,Chemicals,14,Expensive,262.0,127.8,-105.1,2,No,No,2026-11-29
+Balkrishna Industries Ltd.,BALKRISIND,Automobile and Auto Components,14,Expensive,2360.0,1000.3,-135.9,1,No,No,2026-11-29
+Godrej Properties Ltd.,GODREJPROP,Realty,14,Expensive,1943.0,810.4,-139.8,2,No,No,2026-11-29
+Biocon Ltd.,BIOCON,Healthcare,14,Expensive,362.0,141.9,-155.2,2,No,No,2026-11-29
+SRF Ltd.,SRF,Chemicals,14,Expensive,2560.0,962.2,-166.0,0,No,No,2026-11-29
+Titagarh Rail Systems Ltd.,TITAGARH,Capital Goods,14,Expensive,751.0,265.2,-183.2,0,No,No,2026-11-29
+UltraTech Cement Ltd.,ULTRACEMCO,Construction Materials,14,Expensive,12578.0,4116.6,-205.5,0,No,No,2026-11-29
+Syngene International Ltd.,SYNGENE,Healthcare,14,Expensive,448.0,133.4,-235.9,1,No,No,2026-11-29
+Bharat Heavy Electricals Ltd.,BHEL,Capital Goods,14,Expensive,422.0,119.6,-252.9,2,No,No,2026-11-29
+Bata India Ltd.,BATAINDIA,Consumer Durables,14,Expensive,624.0,171.0,-265.0,1,No,No,2026-11-29
+Mankind Pharma Ltd.,MANKIND,Healthcare,14,Expensive,2689.0,735.8,-265.4,0,No,No,2026-11-29
+The Ramco Cements Ltd.,RAMCOCEM,Construction Materials,14,Expensive,825.0,221.3,-272.8,0,No,No,2026-11-29
+Fortis Healthcare Ltd.,FORTIS,Healthcare,14,Expensive,832.0,210.9,-294.5,0,No,No,2026-11-29
+Prestige Estates Projects Ltd.,PRESTIGE,Realty,14,Expensive,1797.0,433.6,-314.4,1,No,No,2026-11-29
+Carborundum Universal Ltd.,CARBORUNIV,Capital Goods,14,Expensive,1001.0,233.5,-328.7,1,No,No,2026-11-29
+Voltas Ltd.,VOLTAS,Consumer Durables,14,Expensive,1187.0,259.5,-357.4,2,No,No,2026-11-29
+Gujarat Fluorochemicals Ltd.,FLUOROCHEM,Chemicals,14,Expensive,4824.0,1033.1,-367.0,0,No,No,2026-11-29
+Delhivery Ltd.,DELHIVERY,Services,14,Expensive,459.0,90.8,-405.4,0,No,No,2026-11-29
+Tata Communications Ltd.,TATACOMM,Telecommunication,14,Expensive,1707.0,337.2,-406.3,2,No,No,2026-11-29
+Bharat Forge Ltd.,BHARATFORG,Automobile and Auto Components,14,Expensive,1771.0,329.2,-437.9,0,No,No,2026-11-29
+Max Healthcare Institute Ltd.,MAXHEALTH,Healthcare,14,Expensive,1071.0,195.1,-448.8,0,No,No,2026-11-29
+Signatureglobal (India) Ltd.,SIGNATURE,Realty,14,Expensive,846.0,150.0,-463.9,2,No,No,2026-11-29
+BEML Ltd.,BEML,Capital Goods,14,Expensive,2346.0,389.6,-502.2,1,No,No,2026-11-29
+Aster DM Quality Care Ltd.,ASTERDM,Healthcare,14,Expensive,757.0,109.9,-588.6,2,No,No,2026-11-29
+Krishna Institute of Medical Sciences Ltd.,KIMS,Healthcare,14,Expensive,786.0,101.1,-677.6,1,No,No,2026-11-29
+Cohance Lifesciences Ltd.,COHANCE,Healthcare,14,Expensive,498.0,54.1,-819.9,1,No,No,2026-11-29
+Physicswallah Ltd.,PWL,Consumer Services,14,Expensive,131.0,13.6,-860.3,0,No,No,2026-11-29
+Onesource Specialty Pharma Ltd.,ONESOURCE,Healthcare,14,Expensive,1538.0,107.6,-1329.2,1,No,No,2026-11-29
+Eternal Ltd.,ETERNAL,Consumer Services,14,Expensive,363.0,19.3,-1781.6,1,No,No,2026-11-29
+Devyani International Ltd.,DEVYANI,Consumer Services,14,Expensive,126.0,5.2,-2337.3,1,No,No,2026-11-29
+GE Vernova T&D India Ltd.,GVT&D,Capital Goods,14,Expensive,4263.0,82.9,-5043.2,0,No,No,2026-11-29
+Abbott India Ltd.,ABBOTINDIA,Healthcare,14,Unknown,,,,0,No,No,2026-11-29
+Ather Energy Ltd.,ATHERENERG,Automobile and Auto Components,14,Unknown,1888.0,,,1,No,No,2026-11-29
+Bharat Coking Coal Ltd.,BHARATCOAL,Oil Gas & Consumable Fuels,14,Unknown,,,,3,No,No,2026-11-29
+Bharat Dynamics Ltd.,BDL,Capital Goods,14,Unknown,,,,1,No,No,2026-11-29
+Bharti Hexacom Ltd.,BHARTIHEXA,Telecommunication,14,Unknown,,,,0,No,No,2026-11-29
+Brainbees Solutions Ltd.,FIRSTCRY,Consumer Services,14,Unknown,160.0,,,1,No,No,2026-11-29
+GMR Airports Ltd.,GMRAIRPORT,Services,14,Unknown,99.3,,,1,No,No,2026-11-29
+Gillette India Ltd.,GILLETTE,Fast Moving Consumer Goods,14,Unknown,,,,0,No,No,2026-11-29
+ITI Ltd.,ITI,Telecommunication,14,Unknown,257.0,,,1,No,No,2026-11-29
+InterGlobe Aviation Ltd.,INDIGO,Services,14,Unknown,5660.0,,,3,No,No,2026-11-29
+LG Electronics India Ltd.,LGEINDIA,Consumer Durables,14,Unknown,,,,1,No,No,2026-11-29
+Meesho Ltd.,MEESHO,Consumer Services,14,Unknown,258.0,,,1,No,No,2026-11-29
+Motherson Sumi Wiring India Ltd.,MSUMI,Automobile and Auto Components,14,Unknown,,,,0,No,No,2026-11-29
+Ola Electric Mobility Ltd.,OLAELEC,Automobile and Auto Components,14,Unknown,32.0,,,1,No,No,2026-11-29
+Schneider Electric Infrastructure Ltd.,SCHNEIDER,Capital Goods,14,Unknown,,,,1,No,No,2026-11-29
+Swiggy Ltd.,SWIGGY,Consumer Services,14,Unknown,180.0,,,1,No,No,2026-11-29
+Tega Industries Ltd.,TEGA,Capital Goods,14,Unknown,1510.0,,,2,No,No,2026-11-29
+Tejas Networks Ltd.,TEJASNET,Telecommunication,14,Unknown,402.0,,,3,No,No,2026-11-29
+Urban Company Ltd.,URBANCO,Consumer Services,14,Unknown,175.0,,,3,No,No,2026-11-29
+India Cements Ltd.,INDIACEM,Construction Materials,0,Expensive,313.0,194.9,-60.6,0,No,No,2026-11-29
+Jindal Steel Ltd.,JINDALSTEL,Metals & Mining,0,Expensive,1139.0,604.3,-88.5,0,No,No,2026-11-29
+Afcons Infrastructure Ltd.,AFCONS,Construction,0,Expensive,219.0,113.4,-93.1,3,No,No,2026-11-29
+Whirlpool of India Ltd.,WHIRLPOOL,Consumer Durables,0,Expensive,790.0,393.6,-100.7,1,No,No,2026-11-29
+Balrampur Chini Mills Ltd.,BALRAMCHIN,Fast Moving Consumer Goods,0,Expensive,675.0,315.9,-113.7,0,No,No,2026-11-29
+MMTC Ltd.,MMTC,Services,0,Expensive,51.0,21.9,-133.1,2,No,No,2026-11-29
+ITC Hotels Ltd.,ITCHOTELS,Consumer Services,0,Expensive,185.0,77.7,-138.1,0,No,No,2026-11-29
+HFCL Ltd.,HFCL,Telecommunication,0,Expensive,172.0,68.5,-151.0,1,No,No,2026-11-29
+Graphite India Ltd.,GRAPHITE,Capital Goods,0,Expensive,792.0,299.0,-164.9,1,No,No,2026-11-29
+Rail Vikas Nigam Ltd.,RVNL,Construction,0,Expensive,191.0,69.3,-175.6,2,No,No,2026-11-29
+Shree Cement Ltd.,SHREECEM,Construction Materials,0,Expensive,25160.0,8083.5,-211.2,0,No,No,2026-11-29
+Sterlite Technologies Ltd.,STLTECH,Telecommunication,0,Expensive,619.0,170.2,-263.7,1,No,No,2026-11-29
+Welspun Living Ltd.,WELSPUNLIV,Textiles,0,Expensive,286.0,75.0,-281.6,1,No,No,2026-11-29
+NTPC Green Energy Ltd.,NTPCGREEN,Power,0,Expensive,82.2,20.1,-308.4,2,No,No,2026-11-29
+HDFC Life Insurance Company Ltd.,HDFCLIFE,Financial Services,0,Expensive,588.0,137.8,-326.6,0,No,No,2026-11-29
+Wockhardt Ltd.,WOCKPHARMA,Healthcare,0,Expensive,2244.0,418.9,-435.7,0,No,No,2026-11-29
+Aegis Vopak Terminals Ltd.,AEGISVOPAK,Oil Gas & Consumable Fuels,0,Expensive,284.0,49.7,-471.4,0,No,No,2026-11-29
+Max Financial Services Ltd.,MFSL,Financial Services,0,Expensive,1425.0,141.2,-909.3,1,No,No,2026-11-29
+Fertilisers and Chemicals Travancore Ltd.,FACT,Chemicals,0,Expensive,788.0,10.4,-7443.9,3,No,No,2026-11-29
+Aditya Birla Real Estate Ltd.,ABREL,Realty,0,Unknown,1272.0,,,1,No,No,2026-11-29
+Bagmane Prime Office REIT,BAGMANE,Realty,0,Unknown,105.0,,,1,No,No,2026-11-29
+Canara HSBC Life Insurance Company Ltd.,CANHLIFE,Financial Services,0,Unknown,,,,0,No,No,2026-11-29
+HEG Ltd.,HEGRAPHITE,Capital Goods,0,Unknown,,,,0,No,No,2026-11-29
+Honeywell Automation India Ltd.,HONAUT,Capital Goods,0,Unknown,,,,0,No,No,2026-11-29
+ICICI Prudential Asset Management Company Ltd.,ICICIAMC,Financial Services,0,Unknown,2975.0,,,0,No,No,2026-11-29
+NMDC Steel Ltd.,NSLNISP,Metals & Mining,0,Unknown,,,,0,No,No,2026-11-29
+Piramal Pharma Ltd.,PPLPHARMA,Healthcare,0,Unknown,231.0,,,2,No,No,2026-11-29
+Reliance Power Ltd.,RPOWER,Power,0,Unknown,17.1,,,2,No,No,2026-11-29
+SBI Life Insurance Company Ltd.,SBILIFE,Financial Services,0,Unknown,,,,0,No,No,2026-11-29
+Siemens Energy India Ltd.,ENRIN,Capital Goods,0,Unknown,,,,0,No,No,2026-11-29
+Tata Chemicals Ltd.,TATACHEM,Chemicals,0,Unknown,662.0,,,1,No,No,2026-11-29
+Tata Teleservices (Maharashtra) Ltd.,TTML,Telecommunication,0,Unknown,33.8,,,1,No,No,2026-11-29
+Vedanta Iron and Steel Ltd.,VISL,Metals & Mining,0,Unknown,24.3,,,1,No,No,2026-11-29
+Vedanta Power Ltd.,VEDPOWER,Power,0,Unknown,34.0,,,3,No,No,2026-11-29
+Vodafone Idea Ltd.,IDEA,Telecommunication,0,Unknown,11.6,,,1,No,No,2026-11-29
