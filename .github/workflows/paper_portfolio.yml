@@ -1,13 +1,13 @@
 {
-"name": "paper portfolio",
-"on": {"schedule": [{"cron": "30 2 * * *"}, {"cron": "30 9 * * *"}], "workflow_dispatch": {}},
-"jobs": {"news": {"runs-on": "ubuntu-latest", "timeout-minutes": 15, "steps": [
+"name": "Paper Portfolio",
+"on": {"schedule": [{"cron": "30 5 * * 0"}], "workflow_dispatch": {}},
+"jobs": {"paper": {"runs-on": "ubuntu-latest", "timeout-minutes": 15, "permissions": {"contents": "write"}, "steps": [
 {"name": "Checkout repo", "uses": "actions/checkout@v4"},
 {"name": "Set up Python", "uses": "actions/setup-python@v5", "with": {"python-version": "3.11"}},
 {"name": "Install dependencies", "run": "pip install -r requirements.txt"},
-{"name": "Clean pasted characters", "run": "sed -i 's/\\xC2\\xA0/ /g' paper_portfolio.py"},
-{"name": "Run news script", "run": "python paper_portfolio.py", "env": {"GEMINI_API_KEY": "${{ secrets.GEMINI_API_KEY }}"}},
-{"name": "Set subject", "run": "echo \"SUBJECT=$(cat subject.txt)\" >> $GITHUB_ENV"},
-{"name": "Email the summary", "uses": "dawidd6/action-send-mail@v3", "with": {"server_address": "smtp.gmail.com", "server_port": 465, "secure": true, "username": "${{ secrets.EMAIL_USER }}", "password": "${{ secrets.EMAIL_APP_PASSWORD }}", "subject": "Portfolio", "to": "${{ secrets.EMAIL_TO }}", "from": "Paper Portfolio News <${{ secrets.EMAIL_USER }}>", "body": "file://paper_report.txt", "html_body": "file://paper_report.html"}}
+{"name": "Run paper portfolio", "run": "python paper_portfolio.py"},
+{"name": "Save trades", "run": "git config user.name \"github-actions\" && git config user.email \"actions@users.noreply.github.com\" && git add paper_trades.csv && (git diff --cached --quiet || (git commit -m \"Update paper trades\" && git pull --rebase && git push))"},
+{"name": "Set subject", "run": "echo \"SUBJECT=$(cat paper_subject.txt)\" >> $GITHUB_ENV"},
+{"name": "Email the report", "uses": "dawidd6/action-send-mail@v3", "with": {"server_address": "smtp.gmail.com", "server_port": 465, "secure": true, "username": "${{ secrets.EMAIL_USER }}", "password": "${{ secrets.EMAIL_APP_PASSWORD }}", "subject": "${{ env.SUBJECT }}", "to": "${{ secrets.EMAIL_TO }}", "from": "Paper Portfolio <${{ secrets.EMAIL_USER }}>", "body": "file://paper_report.txt", "html_body": "file://paper_report.html"}}
 ]}}
 }
