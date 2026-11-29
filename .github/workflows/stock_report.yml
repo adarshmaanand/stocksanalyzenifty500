@@ -5,6 +5,7 @@
 {"name": "Checkout repo", "uses": "actions/checkout@v4"},
 {"name": "Set up Python", "uses": "actions/setup-python@v5", "with": {"python-version": "3.11"}},
 {"name": "Install dependencies", "run": "pip install -r requirements.txt"},
+{"name": "Clean hidden characters", "run": "sed -i 's/\\xC2\\xA0/ /g' *.py"},
 {"name": "Run stock report", "run": "python stock_report.py", "env": {"SYMBOL": "${{ github.event.inputs.symbol }}", "GEMINI_API_KEY": "${{ secrets.GEMINI_API_KEY }}"}},
 {"name": "Set subject", "run": "echo \"SUBJECT=$(cat stock_report_subject.txt)\" >> $GITHUB_ENV"},
 {"name": "Email the report", "uses": "dawidd6/action-send-mail@v3", "with": {"server_address": "smtp.gmail.com", "server_port": 465, "secure": true, "username": "${{ secrets.EMAIL_USER }}", "password": "${{ secrets.EMAIL_APP_PASSWORD }}", "subject": "${{ env.SUBJECT }}", "to": "${{ secrets.EMAIL_TO }}", "from": "Stock Report <${{ secrets.EMAIL_USER }}>", "body": "file://stock_report.txt", "html_body": "file://stock_report.html"}}
