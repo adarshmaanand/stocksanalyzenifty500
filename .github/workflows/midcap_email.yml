@@ -7,7 +7,7 @@
 {"name": "Install dependencies", "run": "pip install -r requirements.txt"},
 {"name": "Clean hidden characters", "run": "sed -i 's/\\xC2\\xA0/ /g' *.py"},
 {"name": "Run midcap script", "run": "python stock_screener_midcap.py", "env": {"MAX_STOCKS": "0"}},
-{"name": "Save watchlist", "run": "git config user.name \"github-actions\" && git config user.email \"actions@users.noreply.github.com\" && git add watchlist_midcap.csv && (git diff --cached --quiet || (git commit -m \"Update Midcap watchlist\" && git pull --rebase && git push))"},
+{"name": "Save watchlist", "run": "git config user.name \"github-actions\" && git config user.email \"actions@users.noreply.github.com\" && git add watchlist_nifty500.csv && (git diff --cached --quiet || (git commit -m \"Update Nifty 500 watchlist\" && git pull --rebase --autostash && git push))"},
 {"name": "Email the Excel file", "uses": "dawidd6/action-send-mail@v3", "with": {"server_address": "smtp.gmail.com", "server_port": 465, "secure": true, "username": "${{ secrets.EMAIL_USER }}", "password": "${{ secrets.EMAIL_APP_PASSWORD }}", "subject": "Nifty Midcap 150 Value + Growth Picks", "to": "${{ secrets.EMAIL_TO }}", "from": "Stock Bot <${{ secrets.EMAIL_USER }}>", "body": "file://top_picks_midcap.txt", "attachments": "midcap_ranking.xlsx"}}
 ]}}
 }
