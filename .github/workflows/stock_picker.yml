@@ -1,0 +1,16 @@
+{
+"name": "Stock Picker",
+"on": {
+  "schedule": [{"cron": "0 2 * * 1-5"}, {"cron": "15 4 * * 1-5"}],
+  "workflow_dispatch": {"inputs": {"stocks": {"description": "Symbols, comma separated (blank = my_stocks.txt)", "required": false, "type": "string"}}}
+},
+"jobs": {"picks": {"runs-on": "ubuntu-latest", "timeout-minutes": 15, "steps": [
+{"name": "Checkout repo", "uses": "actions/checkout@v4"},
+{"name": "Set up Python", "uses": "actions/setup-python@v5", "with": {"python-version": "3.11"}},
+{"name": "Install dependencies", "run": "pip install requests pandas numpy"},
+{"name": "Clean pasted characters", "run": "sed -i 's/\\xC2\\xA0/ /g' stock_picker.py my_stocks.txt"},
+{"name": "Run stock picker", "run": "python stock_picker.py", "env": {"GEMINI_API_KEY": "${{ secrets.GEMINI_API_KEY }}", "STOCKS": "${{ inputs.stocks }}", "CAPITAL": "100000", "RISK_PCT": "1"}},
+{"name": "Set subject", "run": "echo \"SUBJECT=$(cat subject.txt)\" >> $GITHUB_ENV"},
+{"name": "Email the picks", "uses": "dawidd6/action-send-mail@v3", "with": {"server_address": "smtp.gmail.com", "server_port": 465, "secure": true, "username": "${{ secrets.EMAIL_USER }}", "password": "${{ secrets.EMAIL_APP_PASSWORD }}", "subject": "${{ env.SUBJECT }}", "to": "${{ secrets.EMAIL_TO }}", "from": "Stock Picker <${{ secrets.EMAIL_USER }}>", "body": "file://picks.txt", "html_body": "file://picks.html"}}
+]}}
+}
