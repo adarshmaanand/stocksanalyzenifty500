@@ -18,6 +18,7 @@ GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash"
 MIN_TRADES = 15                                           # backtest sample needed
 MIN_TURNOVER = 10e7                                       # Rs 10 crore average daily turnover
 e = html.escape
+TOP_N = 12                                                # long-term review size
 
 MODES = {
     # threshold = minimum score (0-100); stop/target in ATRs; cost = assumed round trip %
@@ -336,7 +337,167 @@ def build_report(rows, notes, now, market_text):
     return subject, "\n".join(h), "\n".join(t)
 
 
+# ---------------- 1-3 year review ----------------
+def fetch(name):
+    import yfinance as yf
+    for suffix in (".NS", ".BO"):
+        sym = name if "." in name else name + suffix
+        try:
+            t = yf.Ticker(sym)
+            info = t.info
+            hist = t.history(period="3y")
+            if info.get("quoteType") and len(hist) > 100:
+                return sym, info, hist["Close"].dropna(), t
+        except Exception as ex:
+            print(f"{sym}: {str(ex)[:80]}")
+    return None
+
+
+def cagr(t, row):
+    """Yearly growth of an income statement line over the years Yahoo provides."""
+    try:
+        s = t.income_stmt.loc[row].dropna().sort_index()
+        years = (s.index[-1] - s.index[0]).days / 365.25
+        if years >= 1.5 and s.iloc[0] > 0 and s.iloc[-1] > 0:
+            return (s.iloc[-1] / s.iloc[0]) ** (1 / years) - 1
+    except Exception:
+        pass
+    return None
+
+
+def evaluate(name):
+    got = fetch(name)
+    if not got:
+        return None, "no data"
+    sym, info, close, t = got
+    if info["quoteType"] != "EQUITY":
+        return None, "ETF/fund, no company fundamentals"
+    bank = info.get("sector") == "Financial Services"
+    sales, profit = cagr(t, "Total Revenue"), cagr(t, "Net Income")
+    price = float(close.iloc[-1])
+    avg200 = float(close.tail(200).mean())
+    pe, de = info.get("trailingPE"), info.get("debtToEquity")
+    # (points, label, value, pass rule). Missing data earns nothing.
+    checks = [
+        (15, "Sales growth a year above 10%", sales, lambda x: x > 0.10),
+        (20, "Profit growth a year above 12%", profit, lambda x: x > 0.12),
+        (20, "Return on equity above 15%", info.get("returnOnEquity"), lambda x: x > 0.15),
+        (10, "Net margin above 8%", info.get("profitMargins"), lambda x: x > 0.08),
+        (15, "P/E between 0 and 40", pe, lambda x: 0 < x < 40),
+        (10, "Price above 200-day average", price / avg200 - 1, lambda x: x > 0),
+    ]
+    if not bank:   # debt and cash flow ratios do not mean the same for lenders
+        checks += [(10, "Debt/equity below 0.8", de, lambda x: x < 80),
+                   (10, "Positive operating cash flow", info.get("operatingCashflow"), lambda x: x > 0)]
+    total = sum(c[0] for c in checks)
+    got_pts = sum(p for p, _, v, rule in checks if v is not None and rule(v))
+    missing = sum(v is None for _, _, v, _ in checks)
+    pct = lambda x: "n/a" if x is None else f"{x * 100:.0f}%"
+    return {
+        "symbol": sym, "name": info.get("longName") or name, "sector": info.get("sector", "n/a"),
+        "score": round(100 * got_pts / total), "missing": missing, "price": price,
+        "mcap_cr": (info.get("marketCap") or 0) / 1e7,
+        "facts": f"P/E {pe and round(pe, 1) or 'n/a'} | ROE {pct(info.get('returnOnEquity'))} | "
+                 f"Sales CAGR {pct(sales)} | Profit CAGR {pct(profit)}",
+        "pros": [l for _, l, v, r in checks if v is not None and r(v)],
+        "cons": ["Fails: " + l for _, l, v, r in checks if v is not None and not r(v)],
+        "news": [], "ai": {},
+    }, ""
+
+
+def long_news(company):
+    out = []
+    for topic in ("results OR guidance", "capex OR expansion OR order OR acquisition",
+                  "SEBI OR fraud OR downgrade OR resignation"):
+        query = quote(f'"{company}" ({topic}) when:90d')
+        try:
+            r = requests.get(f"https://news.google.com/rss/search?q={query}&hl=en-IN&gl=IN&ceid=IN:en",
+                             timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+            r.raise_for_status()
+            items = [(email.utils.parsedate_to_datetime(i.findtext("pubDate")), i.findtext("title"),
+                      i.findtext("link")) for i in ET.fromstring(r.content).iter("item")]
+            out += sorted(items, reverse=True)[:4]
+        except Exception as ex:
+            print(f"News failed for {company}: {str(ex)[:80]}")
+    return [(f"{d:%d %b %Y}: {title}", link) for d, title, link in out]
+
+
+def ai_view(row):
+    prompt = (
+        "You are a cautious Indian equity analyst. Using ONLY the data and dated headlines below, assess "
+        "this company for a 1-3 year holding. Do not invent numbers or plans. If headlines do not cover "
+        "something, write 'not found in news'. Return ONLY JSON: "
+        '{"pros": [max 3 strings], "cons": [max 3 strings], "investment_plans": "", '
+        '"future_growth": "", "view": "Positive|Mixed|Negative"}\n'
+        + json.dumps({k: row[k] for k in ("name", "sector", "facts", "pros", "cons")}
+                     | {"headlines": [h for h, _ in row["news"]]}))
+    for model in dict.fromkeys([GEMINI_MODEL, "gemini-3.5-flash-lite"]):
+        for attempt in range(2):
+            try:
+                r = requests.post(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    headers={"x-goog-api-key": GEMINI_KEY}, timeout=120,
+                    json={"contents": [{"parts": [{"text": prompt}]}],
+                          "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}})
+                r.raise_for_status()
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                data = json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
+                return data if isinstance(data, dict) else {}
+            except Exception as ex:
+                print(f"Gemini {model}: {str(ex)[:100]}")
+                time.sleep(30)
+    return {}
+
+
+def long_main():
+    now = datetime.now(IST)
+    rows, skipped = [], []
+    for name in load_symbols():
+        row, why = evaluate(name)
+        if row:
+            rows.append(row)
+        else:
+            skipped.append(f"{name} ({why})")
+        time.sleep(1)
+    # enough data and at least Rs 2,000 crore market value
+    ok = [r for r in rows if r["missing"] <= 2 and r["mcap_cr"] >= 2000]
+    top = sorted(ok, key=lambda r: (-r["score"], -r["mcap_cr"]))[:TOP_N]
+    for r in top:
+        r["news"] = long_news(re.sub(r"\s+(Limited|Ltd\.?)$", "", r["name"]))
+        if GEMINI_KEY:
+            r["ai"] = ai_view(r)
+            time.sleep(8)
+
+    title = f"1-3 Year Stock Review - {now:%d %b %Y}"
+    t = [title, f"Analysed {len(rows)} companies. Top {len(top)} by rule score (not a probability).", ""]
+    h = [f"<div style='font-family:Arial;max-width:700px;margin:auto'><h2>{e(title)}</h2><p>{e(t[1])}</p>"]
+    for n, r in enumerate(top, 1):
+        ai = r["ai"]
+        head = f"{n}. {r['name']} ({r['symbol']}) - score {r['score']}/100, AI view: {ai.get('view', 'n/a')}"
+        lines = [f"Price {r['price']:,.2f} | {r['facts']}",
+                 "Pros: " + "; ".join(map(str, ai.get("pros") or r["pros"])),
+                 "Cons: " + ("; ".join(map(str, ai.get("cons") or r["cons"])) or "none found by these rules"),
+                 "Investment plans: " + str(ai.get("investment_plans", "check news below")),
+                 "Future growth: " + str(ai.get("future_growth", "check news below"))]
+        t += [head] + lines + [f"- {x}" for x, _ in r["news"][:4]] + [""]
+        h.append(f"<h3>{e(head)}</h3><p>" + "<br>".join(e(x) for x in lines) + "</p><ul>"
+                 + "".join(f"<li><a href='{e(u or '')}'>{e(x)}</a></li>" for x, u in r["news"][:4]) + "</ul>")
+    rest = sorted((r for r in rows if r not in top), key=lambda r: -r["score"])
+    tail = ["Other scores: " + ", ".join(f"{r['symbol'].split('.')[0]} {r['score']}" for r in rest),
+            "Skipped: " + (", ".join(skipped) or "none"),
+            "Data from Yahoo Finance can be wrong or old: check company filings. Not investment advice."]
+    t += tail
+    h.append("".join(f"<p style='font-size:12px'>{e(x)}</p>" for x in tail) + "</div>")
+    for path, content in (("picks.txt", "\n".join(t)), ("picks.html", "\n".join(h)),
+                          ("subject.txt", title)):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(content)
+    print("\n".join(t))
+
+
 def main():
+    if os.environ.get("REPORT", "").lower().startswith("long"):
+        return long_main()
     now = datetime.now(IST)
     names = load_symbols()
     if not names:
@@ -380,3 +541,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
