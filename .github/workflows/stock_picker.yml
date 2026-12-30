@@ -18,15 +18,6 @@
           "description": "Symbols, comma separated (blank = my_stocks.txt)",
           "required": false,
           "type": "string"
-        },
-        "report": {
-          "description": "Which report",
-          "type": "choice",
-          "options": [
-            "daily",
-            "long"
-          ],
-          "default": "daily"
         }
       }
     }
@@ -62,8 +53,7 @@
             "GEMINI_API_KEY": "${{ secrets.GEMINI_API_KEY }}",
             "STOCKS": "${{ inputs.stocks }}",
             "CAPITAL": "100000",
-            "RISK_PCT": "1",
-            "REPORT": "${{ github.event.schedule == '30 3 * * 6' && 'long' || inputs.report }}"
+            "RISK_PCT": "1"
           }
         },
         {
