@@ -314,6 +314,8 @@ def build_report(rows, notes, now, market_text):
                      f"| Qty {r['qty']}",
                      f"Backtest: {bt['trades']} trades, {bt['win']:.0f}% wins, "
                      f"{bt['avg']:+.2f}% average per trade after costs"]
+            if r.get("latest"):
+                lines.insert(0, r["latest"])
             if r["live"]:
                 lines.append(r["live"])
             if r["ai"]:
@@ -395,8 +397,11 @@ def evaluate(name):
     pct = lambda x: "n/a" if x is None else f"{x * 100:.0f}%"
     return {
         "symbol": sym, "name": info.get("longName") or name, "sector": info.get("sector", "n/a"),
-        "score": round(100 * got_pts / total), "missing": missing, "price": price,
+        "score": round(100 * got_pts / total), "missing": missing, "price": price, "price_date": f"{close.index[-1]:%d %b %Y}",
         "mcap_cr": (info.get("marketCap") or 0) / 1e7,
+        "quarter": (f"Latest quarter to {datetime.fromtimestamp(info['mostRecentQuarter'], IST):%b %Y}: "
+                    f"sales {pct(info.get('revenueGrowth'))}, profit {pct(info.get('earningsGrowth'))} year on year"
+                    if info.get("mostRecentQuarter") else "Latest quarter: not available"),
         "facts": f"P/E {pe and round(pe, 1) or 'n/a'} | ROE {pct(info.get('returnOnEquity'))} | "
                  f"Sales CAGR {pct(sales)} | Profit CAGR {pct(profit)}",
         "pros": [l for _, l, v, r in checks if v is not None and r(v)],
@@ -409,7 +414,7 @@ def long_news(company):
     out = []
     for topic in ("results OR guidance", "capex OR expansion OR order OR acquisition",
                   "SEBI OR fraud OR downgrade OR resignation"):
-        query = quote(f'"{company}" ({topic}) when:90d')
+        query = quote(f'"{company}" ({topic}) when:30d')
         try:
             r = requests.get(f"https://news.google.com/rss/search?q={query}&hl=en-IN&gl=IN&ceid=IN:en",
                              timeout=20, headers={"User-Agent": "Mozilla/5.0"})
@@ -429,7 +434,7 @@ def ai_view(row):
         "something, write 'not found in news'. Return ONLY JSON: "
         '{"pros": [max 3 strings], "cons": [max 3 strings], "investment_plans": "", '
         '"future_growth": "", "view": "Positive|Mixed|Negative"}\n'
-        + json.dumps({k: row[k] for k in ("name", "sector", "facts", "pros", "cons")}
+        + json.dumps({k: row[k] for k in ("name", "sector", "facts", "quarter", "pros", "cons")}
                      | {"headlines": [h for h, _ in row["news"]]}))
     for model in dict.fromkeys([GEMINI_MODEL, "gemini-3.5-flash-lite"]):
         for attempt in range(2):
@@ -462,10 +467,12 @@ def long_main():
     # enough data and at least Rs 2,000 crore market value
     ok = [r for r in rows if r["missing"] <= 2 and r["mcap_cr"] >= 2000]
     top = sorted(ok, key=lambda r: (-r["score"], -r["mcap_cr"]))[:TOP_N]
+    ai_on = bool(GEMINI_KEY)
     for r in top:
         r["news"] = long_news(re.sub(r"\s+(Limited|Ltd\.?)$", "", r["name"]))
-        if GEMINI_KEY:
+        if ai_on:
             r["ai"] = ai_view(r)
+            ai_on = bool(r["ai"])      # stop calling once the quota or API fails
             time.sleep(8)
 
     title = f"1-3 Year Stock Review - {now:%d %b %Y}"
@@ -474,7 +481,7 @@ def long_main():
     for n, r in enumerate(top, 1):
         ai = r["ai"]
         head = f"{n}. {r['name']} ({r['symbol']}) - score {r['score']}/100, AI view: {ai.get('view', 'n/a')}"
-        lines = [f"Price {r['price']:,.2f} | {r['facts']}",
+        lines = [f"Price {r['price']:,.2f} on {r['price_date']} | {r['facts']}", r["quarter"],
                  "Pros: " + "; ".join(map(str, ai.get("pros") or r["pros"])),
                  "Cons: " + ("; ".join(map(str, ai.get("cons") or r["cons"])) or "none found by these rules"),
                  "Investment plans: " + str(ai.get("investment_plans", "check news below")),
@@ -488,16 +495,10 @@ def long_main():
             "Data from Yahoo Finance can be wrong or old: check company filings. Not investment advice."]
     t += tail
     h.append("".join(f"<p style='font-size:12px'>{e(x)}</p>" for x in tail) + "</div>")
-    for path, content in (("picks.txt", "\n".join(t)), ("picks.html", "\n".join(h)),
-                          ("subject.txt", title)):
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(content)
-    print("\n".join(t))
+    return "\n".join(t), "\n".join(h)
 
 
 def main():
-    if os.environ.get("REPORT", "").lower().startswith("long"):
-        return long_main()
     now = datetime.now(IST)
     names = load_symbols()
     if not names:
@@ -532,7 +533,25 @@ def main():
             if r["verdict"] == "BUY SETUP":
                 r["live"] = live_status(r, now)
 
+    latest = {}
+    for r in rows:
+        if r["verdict"] != "AVOID":
+            if r["symbol"] not in latest:
+                try:
+                    bar = chart(r["symbol"], "5d", "5m")
+                    latest[r["symbol"]] = f"Latest price {bar['close'].iloc[-1]:,.2f} ({bar.index[-1]:%d %b %H:%M} IST)"
+                except Exception as ex:
+                    latest[r["symbol"]] = "Latest price unavailable"
+            r["latest"] = latest[r["symbol"]]
+
     subject, body_html, body_text = build_report(rows, notes, now, market_text)
+    try:
+        long_text, long_html = long_main()
+    except Exception as ex:
+        long_text = f"1-3 year review failed: {str(ex)[:200]}"
+        long_html = f"<p>{e(long_text)}</p>"
+    body_text += "\n\n" + long_text
+    body_html += long_html
     for path, content in (("picks.html", body_html), ("picks.txt", body_text), ("subject.txt", subject)):
         with open(path, "w", encoding="utf-8") as f:
             f.write(content)
@@ -541,5 +560,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
